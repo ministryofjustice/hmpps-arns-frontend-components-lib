@@ -8,5 +8,6 @@ export default configureAllowedScripts({
     'node_modules/unrs-resolver@1.12.2': 'ALLOW',
     // Needed by esbuild for watching files during development
     'node_modules/@parcel/watcher@2.6.0': 'ALLOW',
+    'node_modules/tar@^8.0.2': 'ALLOW',
   },
 })
